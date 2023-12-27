@@ -33,6 +33,8 @@ e.	Area of Interest:
 6.	Commit the file to the repo. 
 ![2 6 commit](https://github.com/mythiligs/register_number/assets/153058469/1f9b2ef7-0cd0-4b27-ba45-64ce7cbe128a)
 7.	Push the file to the remote repo.
+![Screenshot 2023-12-28 014044](https://github.com/mythiligs/register_number/assets/153058469/d3b14990-65d1-4818-b387-538201d06093)
+
 8.	Add the screenshot for each step in GitHub Wiki with the topics and commands
 
 Q3: Jenkins 
@@ -43,6 +45,8 @@ Q3: Jenkins
 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
 ![3 3](https://github.com/mythiligs/register_number/assets/153058469/8705eafc-70d8-4362-a60d-c0053c584f65)
 4.	Add the screenshot for each step in GitHub Wiki with the topics and commands
+![Screenshot 2023-12-27 153326](https://github.com/mythiligs/register_number/assets/153058469/2ad4f450-5838-4c8f-91a9-0d56f8cc337e)
+
 
 Q4: Create react app 
 1.	Create a basic react app 
