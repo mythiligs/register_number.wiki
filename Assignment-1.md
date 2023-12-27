@@ -57,6 +57,8 @@ e.	Area of Interest:
 ![image](https://github.com/mythiligs/register_number/assets/153058469/c8c5929b-6399-4d48-8a62-7bae71f98cf6)
 
 3.Test the app locally and take the screenshot 
+![Screenshot 2023-12-27 212532](https://github.com/mythiligs/register_number/assets/153058469/0d106a76-7967-4672-ba6f-e7502ecf7335)
+
 ![Screenshot 2023-12-27 212509](https://github.com/mythiligs/register_number/assets/153058469/1d8b9d65-2966-4c26-aaa1-0efa6c554e02)
 4.Deploy the same app in Github Pages 
 5.Add the screenshot for each step in GitHub Wiki with the topics and commands 
@@ -67,6 +69,65 @@ Q5: Deploy the app in Github Pages via Jenkins
 3.	Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
 
 Q6: Video Creation Assignment: DevOps in 3 Minutes: 
+
+                    ASSIGNMENT 2
+Q1: Configuration Management | Ansible 8M
+1.	Download and install Ansible in the Ubuntu VM 1M
+
+2.	Write a playbook to perform the below mentioned things: 5M
+a.	Create a file named Registration_Number.txt 
+b.	Create a file named Registration_Number
+c.	Install the package called tree
+
+3.	Commit the Ansible playbook to GitHub repo 1M
+
+4.	Document all the steps with screenshots in GitHub Wiki 1M
+
+: Containerization and Orchestration | Docker 7M
+1.	Download and install Docker in the Ubuntu VM 1M
+![Screenshot 2023-12-27 073141](https://github.com/mythiligs/register_number/assets/153058469/6de59ef7-6c71-4a39-b468-0dee1af87eb0)
+
+2.	Create an account in DockerHub with the personal email ID 1M
+![Screenshot 2023-12-27 075253](https://github.com/mythiligs/register_number/assets/153058469/d1fdcdb4-bdf1-474c-ad89-faca96f38a99)
+
+3.	Do the following things in the Docker: 4M
+a.	Pull the image called alpine
+b.	Tag the alpine image with your register_number
+c.	Push the new image to the dockerhub
+
+4.	Document all the steps with screenshots in GitHub Wiki 1M
+
+Q3: Prometheus 5M
+1.	Download and install Prometheus in the Ubuntu VM 1M
+![promethus install](https://github.com/mythiligs/register_number/assets/153058469/2947d34d-7d1c-4b95-a4f3-f375996797e2)
+
+2.	Configure Prometheus to scrape basic metrics from the machine itself. 1M
+![promethus configure](https://github.com/mythiligs/register_number/assets/153058469/34da02e4-2689-4a36-8dd0-d0ae56977758)
+
+3.	Confirm that Prometheus is up and running by accessing its web interface 1M
+![promethus install - Copy](https://github.com/mythiligs/register_number/assets/153058469/82c7b592-3415-472b-9574-4790b19e6617)
+
+4.	Check the "Targets" page to ensure that Prometheus is successfully scraping metrics. 1M
+![promethus target](https://github.com/mythiligs/register_number/assets/153058469/635fd0f7-36aa-4ba1-a0c9-99a0543f222f)
+
+5.	Document all the steps in GitHub Wiki 1M
+
+Q4: Grafana 5M
+1.	Download and install Grafana in the Ubuntu VM 1M
+![Screenshot 2023-12-27 131724](https://github.com/mythiligs/register_number/assets/153058469/7b106a7a-fd14-42eb-800e-6a0fea7793c9)
+2.	Configure Prometheus as a data source in Grafana. 1M
+![Screenshot 2023-12-27 131526](https://github.com/mythiligs/register_number/assets/153058469/962cced8-54cb-4f26-b99f-0ed72fb06094)
+![image](https://github.com/mythiligs/register_number/assets/153058469/da3e13ea-6483-4135-8bbf-29a81fd85923)
+
+3.	Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 2M
+![image](https://github.com/mythiligs/register_number/assets/153058469/abf561e2-b2a3-4595-895f-307bb7a90cd4)
+
+4.	Document all the steps in GitHub Wiki 1M
+
+
+
+
+
 
 
 
