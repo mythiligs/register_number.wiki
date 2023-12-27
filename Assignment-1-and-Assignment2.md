@@ -141,6 +141,7 @@ https://docs.google.com/presentation/d/1J_5n6cR15zMpJd80Re6ZnSfFXzLR2EEF/edit?us
 
 
 Q7: LinkedIn Post: 
+https://www.linkedin.com/posts/mythili-gopinathan-1a9b63244_i-am-happy-to-share-that-i-have-learned-about-activity-7145840438686400512-hIEi?utm_source=share&utm_medium=member_desktop
 
 Q8: Dev.to Post
 ![Screenshot 2023-12-27 224941](https://github.com/mythiligs/register_number/assets/153058469/d04d8dd8-986f-4b44-9ec4-fdbbd9d10c7f)
