@@ -31,7 +31,56 @@ e.	Area of Interest:
 5.	Add the file to the staging area.
 ![2 5 add](https://github.com/mythiligs/register_number/assets/153058469/445327a4-0b91-4998-b07c-08e684acf1fc)
 6.	Commit the file to the repo. 
+![2 6 commit](https://github.com/mythiligs/register_number/assets/153058469/1f9b2ef7-0cd0-4b27-ba45-64ce7cbe128a)
 7.	Push the file to the remote repo.
+8.	Add the screenshot for each step in GitHub Wiki with the topics and commands
+
+Q3: Jenkins 
+1.	Download and install Jenkins in the Ubuntu 
+![3 1](https://github.com/mythiligs/register_number/assets/153058469/cfad4176-ca82-498d-8905-fc1b6b67fc87)
+2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
+![3 2](https://github.com/mythiligs/register_number/assets/153058469/ebe1f12c-a5cb-4faa-ab77-4496f5d0ceb7)
+3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
+![3 3](https://github.com/mythiligs/register_number/assets/153058469/8705eafc-70d8-4362-a60d-c0053c584f65)
+4.	Add the screenshot for each step in GitHub Wiki with the topics and commands
+
+Q4: Create react app 
+1.	Create a basic react app 
+![Screenshot 2023-12-07 121656](https://github.com/mythiligs/register_number/assets/153058469/5e8fe6d1-abd6-4df5-aa54-9fb73c608400)
+
+2.	Edit the app to display the below mentioned details: 2M
+a.	Name:
+b.	Department:
+c.	Year:
+d.	Register Number:
+e.	Area of Interest:
+![image](https://github.com/mythiligs/register_number/assets/153058469/c8c5929b-6399-4d48-8a62-7bae71f98cf6)
+
+3.Test the app locally and take the screenshot 
+![Screenshot 2023-12-27 212509](https://github.com/mythiligs/register_number/assets/153058469/1d8b9d65-2966-4c26-aaa1-0efa6c554e02)
+4.	Deploy the same app in Github Pages 
+
+5.	Add the screenshot for each step in GitHub Wiki with the topics and commands 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
