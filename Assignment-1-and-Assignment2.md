@@ -143,6 +143,9 @@ https://docs.google.com/presentation/d/1J_5n6cR15zMpJd80Re6ZnSfFXzLR2EEF/edit?us
 Q7: LinkedIn Post: 
 
 Q8: Dev.to Post
+![Screenshot 2023-12-27 224941](https://github.com/mythiligs/register_number/assets/153058469/d04d8dd8-986f-4b44-9ec4-fdbbd9d10c7f)
+
+
 
 
 
