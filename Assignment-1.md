@@ -58,9 +58,19 @@ e.	Area of Interest:
 
 3.Test the app locally and take the screenshot 
 ![Screenshot 2023-12-27 212509](https://github.com/mythiligs/register_number/assets/153058469/1d8b9d65-2966-4c26-aaa1-0efa6c554e02)
-4.	Deploy the same app in Github Pages 
+4.Deploy the same app in Github Pages 
+5.Add the screenshot for each step in GitHub Wiki with the topics and commands 
 
-5.	Add the screenshot for each step in GitHub Wiki with the topics and commands 
+Q5: Deploy the app in Github Pages via Jenkins 
+1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB
+2.	Automate the deployment of above created code in this job. The job should be successfully executed  
+3.	Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
+
+Q6: Video Creation Assignment: DevOps in 3 Minutes: 
+
+
+
+
 
 
 
