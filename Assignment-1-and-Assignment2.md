@@ -150,6 +150,7 @@ b. Parent Company of that tool: Mitchell Hashimoto and Armon Dadgar.
 c. Tool Overview: Purpose and Functionality:Environment Provisioning,Cross-Platform Compatibility,Reproducibility.
 d. Logo of that tool
 ![image](https://github.com/mythiligs/register_number/assets/153058469/30d0d553-513f-4c3b-8e7b-af7c5a709376)
+e.	Whether it is open source or paid one:Vagrant is an open-source tool developed by HashiCorp
 
 
 
