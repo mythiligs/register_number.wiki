@@ -69,6 +69,8 @@ Q5: Deploy the app in Github Pages via Jenkins
 3.	Add the screenshot for each step in GitHub Wiki with the topics and commands 3M
 
 Q6: Video Creation Assignment: DevOps in 3 Minutes: 
+https://drive.google.com/file/d/1JEJ17hqjr8B3v00gXiMqJdBX_PfGeaF-/view?usp=drivesdk
+
 
                     ASSIGNMENT 2
 Q1: Configuration Management | Ansible 8M
@@ -123,6 +125,28 @@ Q4: Grafana 5M
 ![image](https://github.com/mythiligs/register_number/assets/153058469/abf561e2-b2a3-4595-895f-307bb7a90cd4)
 
 4.	Document all the steps in GitHub Wiki 1M
+
+Q5: Poster Designing and Presentation: 9M
+1.	Create a poster by taking any one of the topics in the given syllabus of DevOps. 
+2.	Please feel free to use any tool by your own. 
+3.	This should be printed in an A3 Sheet.
+4.	This is a not a group project.
+Deliverables: 
+•	Poster soft copy
+•	Poster hard copy (A3 Sheet)
+https://drive.google.com/file/d/1JSNPfnnDaGDby0rwQPDbBANA15t9C0rV/view?usp=drivesdk
+
+Q6: Case Studies of Successful DevOps Implementations: 
+https://docs.google.com/presentation/d/1J_5n6cR15zMpJd80Re6ZnSfFXzLR2EEF/edit?usp=drivesdk&ouid=107788391047601091465&rtpof=true&sd=true
+
+
+Q7: LinkedIn Post: 
+
+Q8: Dev.to Post
+
+
+
+
 
 
 
